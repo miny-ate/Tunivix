@@ -88,18 +88,22 @@ document.querySelectorAll('[data-year]').forEach(function(el){
   if(!form) return;
   form.addEventListener('submit', function(e){
     e.preventDefault();
-    var name = form.querySelector('#f-name').value.trim();
-    var email = form.querySelector('#f-email').value.trim();
+    function v(id){ return form.querySelector(id).value.trim(); }
     var service = form.querySelector('#f-service').value;
-    var message = form.querySelector('#f-message').value.trim();
 
-    var subject = 'Supply enquiry' + (service ? ' — ' + service : '');
+    var subject = 'Quotation request' + (service ? ' — ' + service : '');
     var bodyLines = [
-      'Name: ' + name,
-      'Email: ' + email,
-      'Enquiry type: ' + (service || 'Not specified'),
+      'Company Name: ' + (v('#f-company') || 'Not specified'),
+      'Contact Person: ' + v('#f-name'),
+      'Email Address: ' + v('#f-email'),
+      'Telephone Number: ' + (v('#f-phone') || 'Not specified'),
+      'Product Required: ' + (service || 'Not specified'),
+      'Quantity: ' + (v('#f-qty') || 'Not specified'),
+      'Delivery Location: ' + (v('#f-location') || 'Not specified'),
+      'Required Delivery Date: ' + (v('#f-date') || 'Not specified'),
       '',
-      message
+      'Technical Specifications:',
+      v('#f-message')
     ];
     var mailto = 'mailto:operations@tunivix.com'
       + '?subject=' + encodeURIComponent(subject)
