@@ -19,17 +19,19 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
-
-<header class="site-header">
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header" id="siteHeader">
   <div class="wrap nav">
     <a class="nav-mark" href="../" aria-label="Tunivix Industries Limited home">
-      <img src="../assets/img/tunivix-logo-light.png" alt="Tunivix" width="135" height="32">
+      <img class="l-dark" src="../assets/img/tunivix-logo.png" alt="Tunivix" width="135" height="32">
+      <img class="l-light" src="../assets/img/tunivix-logo-light.png" alt="" width="135" height="32" aria-hidden="true">
     </a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="../">Home</a>
       <a href="../about/">About</a>
       <a href="../services/" aria-current="page">Services</a>
@@ -37,74 +39,82 @@
       <a href="../contact/">Contact</a>
       <a class="nav-cta" href="../contact/">Request a Quote</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="bars"><i></i><i></i></span>
     </button>
   </div>
 </header>
 
-<header class="page-hero">
-  <div class="wrap">
-    <div class="page-kicker">Services</div>
-    <h1 class="page-title">Four business lines, one supply partner.</h1>
-    <p class="page-lede">From reinforcement steel and bitumen to industrial equipment and fabricated components, Tunivix supplies the materials that infrastructure and industry are built on.</p>
-  </div>
-</header>
+<main id="main">
 
-<main>
-  <div class="wrap">
+  <section class="page-hero" data-word="Services">
+    <div class="wrap">
+      <div class="eyebrow">Services</div>
+      <h1 class="page-title">Four business lines, <em>one supply partner.</em></h1>
+      <p class="page-lede">From reinforcement steel and bitumen to industrial equipment and fabricated components, Tunivix supplies the materials that infrastructure and industry are built on.</p>
+    </div>
+  </section>
 
-    <section class="section">
-      <div class="card-grid cols-2">
-        <div class="card" id="construction">
+  <section class="section">
+    <div class="wrap">
+      <div class="svc-grid">
+        <div class="svc reveal" id="construction" style="--d:0.0s">
+          <div class="no">01</div>
           <h3>Construction Materials Supply</h3>
           <ul class="card-list"><li>Reinforcement steel and structural steel</li><li>Cement and concrete products</li><li>Sand, ballast and aggregates</li><li>Roofing sheets and building materials</li><li>Paving blocks and cabro</li><li>Drainage and water infrastructure materials</li><li>Construction pipes and fittings</li></ul>
         </div>
-        <div class="card" id="roads">
+        <div class="svc reveal" id="roads" style="--d:0.1s">
+          <div class="no">02</div>
           <h3>Road Construction Materials</h3>
           <ul class="card-list"><li>Bitumen and asphalt-related materials</li><li>Road construction aggregates</li><li>Road marking materials</li><li>Culverts and drainage products</li><li>Geotextiles and geosynthetic materials</li><li>Road safety and traffic management products</li></ul>
         </div>
-        <div class="card" id="industrial">
+        <div class="svc reveal" id="industrial" style="--d:0.0s">
+          <div class="no">03</div>
           <h3>Industrial Supply</h3>
           <ul class="card-list"><li>Industrial equipment and machinery</li><li>Electrical and mechanical supplies</li><li>Water and plumbing systems</li><li>Industrial steel products</li><li>Engineering and infrastructure components</li></ul>
         </div>
-        <div class="card" id="manufacturing">
+        <div class="svc reveal" id="manufacturing" style="--d:0.1s">
+          <div class="no">04</div>
           <h3>Manufacturing and Fabrication</h3>
           <ul class="card-list"><li>Steel fabrication</li><li>Structural metal products</li><li>Construction components</li><li>Industrial manufacturing</li><li>Development of proprietary products and brands</li></ul>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section tvx-block">
-      <div class="section-head">
-        <div class="label">Product Range</div>
-        <h2 class="section-title">Industrial products we supply.</h2>
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Product Range</div>
+        <h2 class="sec-title">Industrial products <em>we supply.</em></h2>
       </div>
-      <div class="tvx-gallery cols-2" style="margin-bottom:16px">
-        <figure class="tvx-fig"><img src="../assets/img/power-protection.webp" alt="Voltage stabilizer and UPS power protection units" loading="lazy"><figcaption>Power protection</figcaption></figure>
-        <figure class="tvx-fig"><img src="../assets/img/control-automation.webp" alt="Open control panel with contactors and wiring" loading="lazy"><figcaption>Control &amp; automation</figcaption></figure>
+      <div class="range-feature reveal">
+        <figure class="shot"><img src="../assets/img/power-protection.webp" alt="Voltage stabilizer and UPS power protection units" loading="lazy"><figcaption>Power protection</figcaption></figure>
+        <figure class="shot"><img src="../assets/img/control-automation.webp" alt="Open control panel with contactors and wiring" loading="lazy"><figcaption>Control &amp; automation</figcaption></figure>
       </div>
-      <div class="tvx-products">
-        <figure class="tvx-tile"><img src="../assets/img/switchgear.webp" alt="Switchgear" loading="lazy"><figcaption>Switchgear</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/distribution-boards.webp" alt="Distribution boards" loading="lazy"><figcaption>Distribution boards</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/transformers.webp" alt="Transformers" loading="lazy"><figcaption>Transformers</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/voltage-stabilizers.webp" alt="Voltage stabilizers" loading="lazy"><figcaption>Voltage stabilizers</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/ups-systems.webp" alt="UPS systems" loading="lazy"><figcaption>UPS systems</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/electric-motors.webp" alt="Electric motors" loading="lazy"><figcaption>Electric motors</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/industrial-pumps.webp" alt="Industrial pumps" loading="lazy"><figcaption>Industrial pumps</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/cables.webp" alt="Industrial cables and accessories" loading="lazy"><figcaption>Cables &amp; accessories</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/cable-management.webp" alt="Cable management trays and conduit" loading="lazy"><figcaption>Cable management</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/industrial-lighting.webp" alt="Industrial high-bay lighting" loading="lazy"><figcaption>Industrial lighting</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/control-panels.webp" alt="Control panels" loading="lazy"><figcaption>Control panels</figcaption></figure>
-        <figure class="tvx-tile"><img src="../assets/img/enclosures-fabrication.webp" alt="Electrical enclosures" loading="lazy"><figcaption>Enclosures &amp; fabrication</figcaption></figure>
+      <div class="products">
+        <figure class="pcard reveal" style="--d:0.00s"><div class="ph"><img src="../assets/img/switchgear.webp" alt="Switchgear" loading="lazy"></div><figcaption>Switchgear</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.06s"><div class="ph"><img src="../assets/img/distribution-boards.webp" alt="Distribution boards" loading="lazy"></div><figcaption>Distribution boards</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.12s"><div class="ph"><img src="../assets/img/transformers.webp" alt="Transformers" loading="lazy"></div><figcaption>Transformers</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.18s"><div class="ph"><img src="../assets/img/voltage-stabilizers.webp" alt="Voltage stabilizers" loading="lazy"></div><figcaption>Voltage stabilizers</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.00s"><div class="ph"><img src="../assets/img/ups-systems.webp" alt="UPS systems" loading="lazy"></div><figcaption>UPS systems</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.06s"><div class="ph"><img src="../assets/img/electric-motors.webp" alt="Electric motors" loading="lazy"></div><figcaption>Electric motors</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.12s"><div class="ph"><img src="../assets/img/industrial-pumps.webp" alt="Industrial pumps" loading="lazy"></div><figcaption>Industrial pumps</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.18s"><div class="ph"><img src="../assets/img/cables.webp" alt="Industrial cables and accessories" loading="lazy"></div><figcaption>Cables &amp; accessories</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.00s"><div class="ph"><img src="../assets/img/cable-management.webp" alt="Cable management trays and conduit" loading="lazy"></div><figcaption>Cable management</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.06s"><div class="ph"><img src="../assets/img/industrial-lighting.webp" alt="Industrial high-bay lighting" loading="lazy"></div><figcaption>Industrial lighting</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.12s"><div class="ph"><img src="../assets/img/control-panels.webp" alt="Control panels" loading="lazy"></div><figcaption>Control panels</figcaption></figure>
+        <figure class="pcard reveal" style="--d:0.18s"><div class="ph"><img src="../assets/img/enclosures-fabrication.webp" alt="Electrical enclosures" loading="lazy"></div><figcaption>Enclosures &amp; fabrication</figcaption></figure>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section tvx-block">
-      <div class="section-head">
-        <div class="label">Selected Manufacturers</div>
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head compact reveal">
+        <div class="eyebrow">Selected Manufacturers</div>
       </div>
-      <div class="tvx-logos">
+      <div class="logo-wall reveal">
         <figure><img src="../assets/img/schneider-electric.webp" alt="Schneider Electric" loading="lazy"></figure>
         <figure><img src="../assets/img/abb.webp" alt="ABB" loading="lazy"></figure>
         <figure><img src="../assets/img/siemens.webp" alt="Siemens" loading="lazy"></figure>
@@ -115,29 +125,35 @@
         <figure><img src="../assets/img/cummins.webp" alt="Cummins" loading="lazy"></figure>
         <figure><img src="../assets/img/caterpillar.webp" alt="Caterpillar" loading="lazy"></figure>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section">
-      <div class="section-head">
-        <div class="label">How We Work</div>
-        <h2 class="section-title">Built for bulk, contract and project supply.</h2>
-        <p class="section-sub">Tunivix operates primarily as a B2B industrial supplier, through the following channels.</p>
+  <section class="section tight">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">How We Work</div>
+        <h2 class="sec-title">Built for bulk, contract <em>and project supply.</em></h2>
+        <p class="sec-sub">Tunivix operates primarily as a B2B industrial supplier, through the following channels.</p>
       </div>
-      <ul class="model-list"><li>Direct sourcing from manufacturers</li><li>Authorised distribution partnerships</li><li>Bulk procurement and supply contracts</li><li>Tender participation</li><li>Framework supply agreements</li><li>Project-based material supply</li><li>Importation and distribution</li><li>Future manufacturing and fabrication</li></ul>
-    </section>
+      <ul class="model-list reveal"><li>Direct sourcing from manufacturers</li><li>Authorised distribution partnerships</li><li>Bulk procurement and supply contracts</li><li>Tender participation</li><li>Framework supply agreements</li><li>Project-based material supply</li><li>Importation and distribution</li><li>Future manufacturing and fabrication</li></ul>
+    </div>
+  </section>
 
-    <section class="cta-band">
-      <div>
-        <h3>Not sure what you need?</h3>
-        <p>Describe the project or tender and we will advise on materials and sourcing.</p>
+    <section class="cta-wrap">
+      <div class="wrap">
+        <div class="cta on-dark reveal">
+          <div>
+            <h3>Not sure what <em>you need?</em></h3>
+            <p>Describe the project or tender and we will advise on materials and sourcing.</p>
+          </div>
+          <a class="btn btn-solid" href="../contact/">Request a Quote</a>
+        </div>
       </div>
-      <a class="btn btn-solid" href="../contact/">Request a Quote</a>
     </section>
 
-  </div>
 </main>
 
-<footer>
+<footer class="on-dark">
   <div class="wrap">
     <div class="foot">
       <div>
