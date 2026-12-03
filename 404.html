@@ -7,6 +7,7 @@
 <meta name="description" content="Page not found.">
 <meta name="theme-color" content="#0d0f2b">
 <meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.tunivix.com/404.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tunivix Industries Limited">
 <meta property="og:title" content="Page Not Found | Tunivix Industries Limited">
@@ -19,46 +20,48 @@
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/style.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
-
-<header class="site-header">
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header" id="siteHeader">
   <div class="wrap nav">
     <a class="nav-mark" href="/" aria-label="Tunivix Industries Limited home">
-      <img src="/assets/img/tunivix-logo-light.png" alt="Tunivix" width="135" height="32">
+      <img class="l-dark" src="/assets/img/tunivix-logo.png" alt="Tunivix" width="135" height="32">
+      <img class="l-light" src="/assets/img/tunivix-logo-light.png" alt="" width="135" height="32" aria-hidden="true">
     </a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="/">Home</a>
       <a href="/about/">About</a>
       <a href="/services/">Services</a>
       <a href="/industries/">Industries</a>
-      <a href="/roadmap/">Roadmap</a>
       <a href="/contact/">Contact</a>
       <a class="nav-cta" href="/contact/">Request a Quote</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="bars"><i></i><i></i></span>
     </button>
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <section class="page-hero" style="border-bottom:none">
-      <div class="page-kicker">404</div>
-      <h1 class="page-title">This page doesn't exist.</h1>
+<main id="main">
+  <section class="notfound">
+    <div class="wrap">
+      <div class="big" aria-hidden="true">404</div>
+      <div class="eyebrow">Page not found</div>
+      <h1 class="page-title" style="margin-top:22px">This page <em>doesn't exist.</em></h1>
       <p class="page-lede">The page you're looking for may have moved or been renamed.</p>
-      <div class="hero-ctas" style="margin-top:32px">
+      <div class="hero-ctas" style="margin-top:36px;animation:none">
         <a class="btn btn-solid" href="/">Back to Home</a>
         <a class="btn btn-outline" href="/contact/">Contact Us</a>
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
 
-<footer>
+<footer class="on-dark">
   <div class="wrap">
     <div class="copy">
       <span>&copy; <span data-year>2026</span> Tunivix Industries Limited. All rights reserved.</span>
