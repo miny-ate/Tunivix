@@ -19,17 +19,19 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
-
-<header class="site-header">
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header" id="siteHeader">
   <div class="wrap nav">
     <a class="nav-mark" href="../" aria-label="Tunivix Industries Limited home">
-      <img src="../assets/img/tunivix-logo-light.png" alt="Tunivix" width="135" height="32">
+      <img class="l-dark" src="../assets/img/tunivix-logo.png" alt="Tunivix" width="135" height="32">
+      <img class="l-light" src="../assets/img/tunivix-logo-light.png" alt="" width="135" height="32" aria-hidden="true">
     </a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="../">Home</a>
       <a href="../about/" aria-current="page">About</a>
       <a href="../services/">Services</a>
@@ -37,110 +39,119 @@
       <a href="../contact/">Contact</a>
       <a class="nav-cta" href="../contact/">Request a Quote</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="bars"><i></i><i></i></span>
     </button>
   </div>
 </header>
 
-<header class="page-hero">
-  <div class="wrap">
-    <div class="page-kicker">About Tunivix</div>
-    <h1 class="page-title">A Kenyan industrial supplier with manufacturing ambitions.</h1>
-    <p class="page-lede">Tunivix Industries Limited supplies the construction, engineering, manufacturing and infrastructure sectors, and is building toward a manufacturing capability of its own.</p>
-  </div>
-</header>
+<main id="main">
 
-<main>
-  <div class="wrap">
+  <section class="page-hero" data-word="About">
+    <div class="wrap">
+      <div class="eyebrow">About Tunivix</div>
+      <h1 class="page-title">A Kenyan industrial supplier with <em>manufacturing ambitions.</em></h1>
+      <p class="page-lede">Tunivix Industries Limited supplies the construction, engineering, manufacturing and infrastructure sectors, and is building toward a manufacturing capability of its own.</p>
+    </div>
+  </section>
 
-    <section class="section">
-      <div class="two-col">
-        <div>
-          <p class="pull-quote">An industrial supply and development enterprise, not merely a hardware retailer or construction contractor.</p>
+  <section class="section">
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <p class="lead-quote">An industrial supply and development enterprise, not merely a hardware retailer or construction contractor.</p>
         </div>
-        <div>
+        <div class="reveal" style="--d:.12s">
           <p>Tunivix Industries Limited is a Kenyan industrial supply and infrastructure materials company, established to serve construction, engineering, manufacturing and infrastructure development.</p>
           <p>We supply quality construction materials, industrial products and infrastructure-related solutions to corporate organisations, contractors, developers, government institutions and other large-scale projects.</p>
           <p>Our long-term ambition is to evolve from a distributor of industrial and construction materials into an established manufacturer, with our own products, production facilities and regional distribution network.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section tvx-block">
-      <div class="tvx-gallery">
-        <figure class="tvx-fig"><img src="../assets/img/power-protection.webp" alt="Power protection equipment" loading="lazy"><figcaption>Power protection</figcaption></figure>
-        <figure class="tvx-fig"><img src="../assets/img/industrial-equipment.webp" alt="Industrial electric motor and pump" loading="lazy"><figcaption>Industrial equipment</figcaption></figure>
-        <figure class="tvx-fig"><img src="../assets/img/control-automation.webp" alt="Control and automation panel" loading="lazy"><figcaption>Control &amp; automation</figcaption></figure>
-      </div>
-    </section>
+  <div class="band-img" aria-hidden="true"><img src="../assets/img/manufacturing.webp" alt="" loading="lazy"></div>
 
-    <section class="section">
-      <div class="section-head">
-        <div class="label">Vision &amp; Mission</div>
-        <h2 class="section-title">Quality, reliability and excellence.</h2>
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Vision &amp; Mission</div>
+        <h2 class="sec-title">Quality, reliability <em>and excellence.</em></h2>
       </div>
-      <div class="two-col">
-        <div>
+      <div class="panels reveal">
+        <div class="panel" data-n="01">
           <h3 class="mini-head">Vision</h3>
           <p>To become a leading East African industrial supply and manufacturing company, recognised for quality, reliability and excellence.</p>
         </div>
-        <div>
+        <div class="panel" data-n="02">
           <h3 class="mini-head">Mission</h3>
           <p>To provide dependable industrial and construction materials through strategic sourcing, competitive pricing, efficient distribution and long-term business partnerships.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section">
-      <div class="section-head">
-        <div class="label">Why Tunivix</div>
-        <h2 class="section-title">What sets us apart as a supplier.</h2>
+  <section class="section alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Why Tunivix</div>
+        <h2 class="sec-title">What sets us apart <em>as a supplier.</em></h2>
       </div>
       <div class="values">
-        <div class="value">
+        <div class="value reveal" style="--d:0.00s">
+          <div class="no">01</div>
           <h3>Reliable sourcing</h3>
           <p>International and local sourcing channels that keep projects supplied.</p>
         </div>
-        <div class="value">
+        <div class="value reveal" style="--d:0.08s">
+          <div class="no">02</div>
           <h3>Competitive pricing</h3>
           <p>Commercial pricing built on direct sourcing and bulk procurement.</p>
         </div>
-        <div class="value">
+        <div class="value reveal" style="--d:0.16s">
+          <div class="no">03</div>
           <h3>Supplier relationships</h3>
           <p>Strong ties with manufacturers and authorised distributors.</p>
         </div>
-        <div class="value">
+        <div class="value reveal" style="--d:0.24s">
+          <div class="no">04</div>
           <h3>Efficient logistics</h3>
           <p>Procurement and logistics organised around project timelines.</p>
         </div>
-        <div class="value">
+        <div class="value reveal" style="--d:0.00s">
+          <div class="no">05</div>
           <h3>Institutional relationships</h3>
           <p>Corporate and institutional relationships built for large-scale supply.</p>
         </div>
-        <div class="value">
+        <div class="value reveal" style="--d:0.08s">
+          <div class="no">06</div>
           <h3>Consistent quality</h3>
           <p>Products that meet the same standard from the first order to the last.</p>
         </div>
-        <div class="value">
+        <div class="value reveal" style="--d:0.16s">
+          <div class="no">07</div>
           <h3>Long-term partnerships</h3>
           <p>Supply partnerships designed to last well beyond a single contract.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="cta-band">
-      <div>
-        <h3>Want to work with us?</h3>
-        <p>Tell us what you need and we will get back to you promptly.</p>
+    <section class="cta-wrap">
+      <div class="wrap">
+        <div class="cta on-dark reveal">
+          <div>
+            <h3>Want to work <em>with us?</em></h3>
+            <p>Tell us what you need and we will get back to you promptly.</p>
+          </div>
+          <a class="btn btn-solid" href="../contact/">Request a Quote</a>
+        </div>
       </div>
-      <a class="btn btn-solid" href="../contact/">Request a Quote</a>
     </section>
 
-  </div>
 </main>
 
-<footer>
+<footer class="on-dark">
   <div class="wrap">
     <div class="foot">
       <div>
