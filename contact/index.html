@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact | Tunivix Industries Limited</title>
-<meta name="description" content="Contact Tunivix Industries Limited in Nairobi, Kenya for construction materials, road materials and industrial supply enquiries.">
+<meta name="description" content="Contact Tunivix Industries Limited in Nairobi, Kenya for electrical equipment, industrial products and power distribution quotations.">
 <meta name="theme-color" content="#0d0f2b">
 <link rel="canonical" href="https://www.tunivix.com/contact/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tunivix Industries Limited">
 <meta property="og:title" content="Contact | Tunivix Industries Limited">
-<meta property="og:description" content="Contact Tunivix Industries Limited in Nairobi, Kenya for construction materials, road materials and industrial supply enquiries.">
+<meta property="og:description" content="Contact Tunivix Industries Limited in Nairobi, Kenya for electrical equipment, industrial products and power distribution quotations.">
 <meta property="og:url" content="https://www.tunivix.com/contact/">
 <meta property="og:image" content="https://www.tunivix.com/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -34,7 +34,7 @@
     <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="../">Home</a>
       <a href="../about/">About</a>
-      <a href="../services/">Services</a>
+      <a href="../services/">Products</a>
       <a href="../industries/">Industries</a>
       <a href="../contact/" aria-current="page">Contact</a>
       <a class="nav-cta" href="../contact/">Request a Quote</a>
@@ -50,8 +50,8 @@
   <section class="page-hero" data-word="Contact">
     <div class="wrap">
       <div class="eyebrow">Contact</div>
-      <h1 class="page-title">Tell us <em>what you need.</em></h1>
-      <p class="page-lede">Reach the team directly, or send your requirements below and we will route them internally.</p>
+      <h1 class="page-title">Let's discuss your <em>supply requirements.</em></h1>
+      <p class="page-lede">Looking for electrical equipment, industrial products or power distribution components? Contact our team or submit your procurement requirements for a quotation.</p>
     </div>
   </section>
 
@@ -66,16 +66,16 @@
             <a href="mailto:operations@tunivix.com">operations@tunivix.com</a>
           </div>
           <div class="direct-line">
-            <small>Engineering</small>
-            <a href="mailto:engineering@tunivix.com">engineering@tunivix.com</a>
+            <small>Noel Shimba, Director</small>
+            <a href="tel:+254743288373">0743 288 373</a>
           </div>
           <div class="direct-line">
-            <small>Accounting</small>
-            <a href="mailto:accounting@tunivix.com">accounting@tunivix.com</a>
+            <small>Telephone / WhatsApp</small>
+            <a href="tel:+254722597251">0722 597 251</a>
           </div>
           <div class="direct-line">
-            <small>Noel Shimba</small>
-            <a href="mailto:noel.shimba@tunivix.com">noel.shimba@tunivix.com</a>
+            <small>Website</small>
+            <a href="/">www.tunivix.com</a>
           </div>
           <div class="direct-line">
             <small>Location</small>
@@ -84,7 +84,7 @@
         </div>
 
         <div class="form-card reveal" style="--d:.12s">
-          <div class="eyebrow">Send an Enquiry</div>
+          <div class="eyebrow">Request a Quotation</div>
           <!--
             EDIT: This form opens the visitor's email client with a pre-filled draft,
             so it works on static hosting with no backend. For in-page submission,
@@ -93,32 +93,54 @@
           -->
           <form id="inquiryForm">
             <div class="form-field">
-              <label for="f-name">Name</label>
+              <label for="f-company">Company Name</label>
+              <input type="text" id="f-company" name="company" autocomplete="organization">
+            </div>
+            <div class="form-field">
+              <label for="f-name">Contact Person</label>
               <input type="text" id="f-name" name="name" autocomplete="name" required>
             </div>
             <div class="form-field">
-              <label for="f-email">Email</label>
+              <label for="f-email">Email Address</label>
               <input type="email" id="f-email" name="email" autocomplete="email" required>
             </div>
             <div class="form-field">
-              <label for="f-service">Enquiry type</label>
+              <label for="f-phone">Telephone Number</label>
+              <input type="tel" id="f-phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="form-field">
+              <label for="f-service">Product Required</label>
               <select id="f-service" name="service">
-                <option value="">Select an enquiry type</option>
-                <option>Construction Materials</option>
-                <option>Road Construction Materials</option>
-                <option>Industrial Supply</option>
-                <option>Manufacturing and Fabrication</option>
-                <option>Tender or framework supply</option>
-                <option>Distribution partnership</option>
+                <option value="">Select a product category</option>
+                <option>Electrical Cables &amp; Accessories</option>
+                <option>Power Distribution Equipment</option>
+                <option>Electrical Protection &amp; Control</option>
+                <option>Industrial Electrical Equipment</option>
+                <option>Lighting Systems</option>
+                <option>Electrical Installation Materials</option>
+                <option>Solar &amp; Energy Equipment</option>
+                <option>Electrical Fabrication</option>
                 <option>Other</option>
               </select>
             </div>
             <div class="form-field">
-              <label for="f-message">Your requirements</label>
+              <label for="f-qty">Quantity</label>
+              <input type="text" id="f-qty" name="quantity">
+            </div>
+            <div class="form-field">
+              <label for="f-message">Technical Specifications</label>
               <textarea id="f-message" name="message" required></textarea>
             </div>
-            <button type="submit" class="btn btn-solid">Send Enquiry</button>
-            <p class="form-note">This opens your email app with the message pre-filled, addressed to our operations team.</p>
+            <div class="form-field">
+              <label for="f-location">Delivery Location</label>
+              <input type="text" id="f-location" name="location">
+            </div>
+            <div class="form-field">
+              <label for="f-date">Required Delivery Date</label>
+              <input type="date" id="f-date" name="date">
+            </div>
+            <button type="submit" class="btn btn-solid">Submit Quotation Request</button>
+            <p class="form-note">This opens your email app with the request pre-filled, addressed to our operations team. Please attach your BOQ or technical documents to the email before sending.</p>
           </form>
         </div>
 
@@ -133,7 +155,7 @@
       <div>
         <a class="brand" href="../" aria-label="Tunivix Industries Limited home"><img src="../assets/img/tunivix-logo-light.png" alt="Tunivix" width="158" height="37"></a>
         <p class="brand-ltd">INDUSTRIES LIMITED</p>
-        <p class="tag">Building Infrastructure.<br>Supplying Industry.<br>Powering Development.</p>
+        <p class="tag">Powering Industry.<br>Building the Future.</p>
       </div>
       <div class="foot-cols">
         <div class="foot-col">
@@ -141,7 +163,7 @@
           <ul>
             <li><a href="../">Home</a></li>
             <li><a href="../about/">About</a></li>
-            <li><a href="../services/">Services</a></li>
+            <li><a href="../services/">Products</a></li>
             <li><a href="../industries/">Industries</a></li>
             <li><a href="../contact/">Contact</a></li>
           </ul>
@@ -151,8 +173,8 @@
           <ul>
             <li>Nairobi, Kenya</li>
             <li><a href="mailto:operations@tunivix.com">operations@tunivix.com</a></li>
-            <li><a href="mailto:engineering@tunivix.com">engineering@tunivix.com</a></li>
-            <li><a href="mailto:accounting@tunivix.com">accounting@tunivix.com</a></li>
+            <li><a href="tel:+254743288373">0743 288 373</a></li>
+            <li><a href="tel:+254722597251">0722 597 251</a></li>
           </ul>
         </div>
       </div>
