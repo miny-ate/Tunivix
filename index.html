@@ -19,17 +19,19 @@
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
-<body>
-
-<header class="site-header">
+<body class="home">
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header" id="siteHeader">
   <div class="wrap nav">
     <a class="nav-mark" href="/" aria-label="Tunivix Industries Limited home">
-      <img src="assets/img/tunivix-logo-light.png" alt="Tunivix" width="135" height="32">
+      <img class="l-dark" src="assets/img/tunivix-logo.png" alt="Tunivix" width="135" height="32">
+      <img class="l-light" src="assets/img/tunivix-logo-light.png" alt="" width="135" height="32" aria-hidden="true">
     </a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="/" aria-current="page">Home</a>
       <a href="about/">About</a>
       <a href="services/">Services</a>
@@ -37,156 +39,177 @@
       <a href="contact/">Contact</a>
       <a class="nav-cta" href="contact/">Request a Quote</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="bars"><i></i><i></i></span>
     </button>
   </div>
 </header>
 
-<header class="hero" id="top">
-  <div class="wrap">
-    <div class="rule"></div>
-    <h1 class="hero-logo"><img src="assets/img/tunivix-logo-light.png" alt="Tunivix Industries Limited" width="675" height="160"></h1>
-    <p class="slogan">Building Infrastructure<i>.</i> Supplying Industry<i>.</i> Powering Development<i>.</i></p>
-    <p class="tagline">A Kenyan industrial supply and infrastructure materials company serving construction, engineering, manufacturing and infrastructure development.</p>
-    <p class="markets">Nairobi, Kenya &nbsp;|&nbsp; East Africa</p>
-    <div class="hero-ctas">
-      <a class="btn btn-solid" href="contact/">Request a Quote</a>
-      <a class="btn btn-outline" href="services/">View Supply Range</a>
+<main id="main">
+
+  <section class="hero on-dark" id="top">
+    <div class="hero-media"><img src="assets/img/plant.webp" alt="" width="2400" height="1600" fetchpriority="high"></div>
+    <div class="wrap hero-body">
+      <div class="eyebrow">Nairobi, Kenya &nbsp;|&nbsp; East Africa</div>
+      <h1 class="hero-title"><span class="sr-only">Tunivix Industries Limited: </span><span class="ln"><span>Building Infrastructure<i>.</i></span></span><span class="ln"><span>Supplying Industry<i>.</i></span></span><span class="ln"><span><em>Powering Development</em><i>.</i></span></span></h1>
+      <p class="hero-lede">A Kenyan industrial supply and infrastructure materials company serving construction, engineering, manufacturing and infrastructure development.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-solid" href="contact/">Request a Quote</a>
+        <a class="btn btn-outline" href="services/">View Supply Range</a>
+      </div>
     </div>
-  </div>
-</header>
-
-<main>
-  <div class="wrap">
-
-    <section id="pillars" aria-label="Our three pillars">
-      <div class="brief">
-        <div class="item">
+    <div class="pillars" id="pillars" aria-label="Our three pillars">
+      <div class="wrap">
+        <div class="pillar">
           <div class="no">01</div>
           <h2>Supply</h2>
           <p>Construction and infrastructure materials for contractors, developers and institutions.</p>
         </div>
-        <div class="item">
+        <div class="pillar">
           <div class="no">02</div>
           <h2>Distribution</h2>
           <p>Industrial products and manufacturer partnerships, sourced directly and delivered efficiently.</p>
         </div>
-        <div class="item">
+        <div class="pillar">
           <div class="no">03</div>
           <h2>Manufacturing</h2>
           <p>Fabrication, our own products and brands: the long-term direction of the company.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section tvx-block">
-      <div class="tvx-gallery">
-        <figure class="tvx-fig"><img src="assets/img/plant.webp" alt="Industrial plant at dusk" loading="lazy"><figcaption>Industrial plants</figcaption></figure>
-        <figure class="tvx-fig"><img src="assets/img/electrical-distribution.webp" alt="Electrical distribution switchgear panels" loading="lazy"><figcaption>Electrical distribution</figcaption></figure>
-        <figure class="tvx-fig"><img src="assets/img/power-generation.webp" alt="Industrial diesel generator" loading="lazy"><figcaption>Power generation</figcaption></figure>
-      </div>
-    </section>
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Construction Materials Supply</span><span>Road Construction Materials</span><span>Industrial Supply</span><span>Manufacturing and Fabrication</span><span>Construction Materials Supply</span><span>Road Construction Materials</span><span>Industrial Supply</span><span>Manufacturing and Fabrication</span><span>Construction Materials Supply</span><span>Road Construction Materials</span><span>Industrial Supply</span><span>Manufacturing and Fabrication</span><span>Construction Materials Supply</span><span>Road Construction Materials</span><span>Industrial Supply</span><span>Manufacturing and Fabrication</span></div></div>
 
-    <section class="section">
-      <div class="section-head">
-        <div class="label">Company Overview</div>
-        <h2 class="section-title">Industrial supply today. Manufacturing tomorrow.</h2>
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Company Overview</div>
+        <h2 class="sec-title">Industrial supply today. <em>Manufacturing tomorrow.</em></h2>
       </div>
-      <div class="two-col">
-        <div>
-          <p class="pull-quote">Our ambition is a leading East African industrial enterprise, with a strong supply network and, progressively, our own manufacturing capability.</p>
+      <div class="split">
+        <div class="reveal">
+          <p class="lead-quote">Our ambition is a leading East African industrial enterprise, with a strong supply network and, progressively, our own manufacturing capability.</p>
         </div>
-        <div>
+        <div class="reveal" style="--d:.12s">
           <p>Tunivix Industries Limited supplies quality construction materials, industrial products and infrastructure-related solutions to corporate organisations, contractors, developers, government institutions and other large-scale projects.</p>
           <p>We work through strategic manufacturing partnerships, competitive pricing and efficient distribution, and we are building toward fabrication and manufacturing of our own.</p>
-          <p><a class="card-link" href="about/">About Tunivix →</a></p>
+          <a class="text-link" href="about/">About Tunivix</a>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="section" id="supply">
-      <div class="section-head">
-        <div class="label">What We Supply</div>
-        <h2 class="section-title">Materials and products for building and industry.</h2>
-        <p class="section-sub">Four business lines covering construction, roads, industrial supply and, over time, manufacturing.</p>
+  <section class="section tight">
+    <div class="wrap">
+      <div class="mosaic reveal">
+        <figure class="shot"><img src="assets/img/electrical-distribution.webp" alt="Electrical distribution switchgear panels" loading="lazy"><figcaption>Electrical distribution</figcaption></figure>
+        <figure class="shot"><img src="assets/img/power-generation.webp" alt="Industrial diesel generator" loading="lazy"><figcaption>Power generation</figcaption></figure>
+        <figure class="shot"><img src="assets/img/control-automation.webp" alt="Control and automation panel" loading="lazy"><figcaption>Control &amp; automation</figcaption></figure>
       </div>
-      <div class="card-grid cols-2">
-        <div class="card">
+    </div>
+  </section>
+
+  <section class="section alt" id="supply">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">What We Supply</div>
+        <h2 class="sec-title">Materials and products for <em>building and industry.</em></h2>
+        <p class="sec-sub">Four business lines covering construction, roads, industrial supply and, over time, manufacturing.</p>
+      </div>
+      <div class="lines">
+        <a class="line reveal" href="services/#construction">
+          <span class="n">01</span>
           <h3>Construction Materials Supply</h3>
           <p>Reinforcement and structural steel, cement, aggregates, roofing, paving blocks, pipes and fittings.</p>
-          <a class="card-link" href="services/#construction">See the range →</a>
-        </div>
-        <div class="card">
+          <span class="go" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="line reveal" href="services/#roads">
+          <span class="n">02</span>
           <h3>Road Construction Materials</h3>
           <p>Bitumen and asphalt materials, aggregates, road marking, culverts, geotextiles and traffic safety products.</p>
-          <a class="card-link" href="services/#roads">See the range →</a>
-        </div>
-        <div class="card">
+          <span class="go" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="line reveal" href="services/#industrial">
+          <span class="n">03</span>
           <h3>Industrial Supply</h3>
           <p>Equipment and machinery, electrical and mechanical supplies, water and plumbing systems, industrial steel.</p>
-          <a class="card-link" href="services/#industrial">See the range →</a>
-        </div>
-        <div class="card">
+          <span class="go" aria-hidden="true">&rarr;</span>
+        </a>
+        <a class="line reveal" href="services/#manufacturing">
+          <span class="n">04</span>
           <h3>Manufacturing and Fabrication</h3>
           <p>Steel fabrication, structural metal products and construction components, leading to our own products and brands.</p>
-          <a class="card-link" href="services/#manufacturing">See the range →</a>
+          <span class="go" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Who We Serve</div>
+        <h2 class="sec-title">Built for <em>large-scale and institutional</em> buyers.</h2>
+      </div>
+      <div class="tiles">
+        <article class="tile reveal">
+          <img src="assets/img/commercial-institutional.webp" alt="Commercial and institutional buildings" loading="lazy">
+          <div class="tile-body">
+            <div class="no">01</div>
+            <h3>Government &amp; County Institutions</h3>
+            <p>Ministries, agencies, county governments, water and utility companies.</p>
+          </div>
+        </article>
+        <article class="tile reveal" style="--d:.1s">
+          <img src="assets/img/construction.webp" alt="Building under construction with a tower crane" loading="lazy">
+          <div class="tile-body">
+            <div class="no">02</div>
+            <h3>Contractors &amp; Engineers</h3>
+            <p>Road, civil engineering, and building and construction contractors.</p>
+          </div>
+        </article>
+        <article class="tile reveal" style="--d:.2s">
+          <img src="assets/img/manufacturing.webp" alt="Industrial manufacturing plant" loading="lazy">
+          <div class="tile-body">
+            <div class="no">03</div>
+            <h3>Developers &amp; Industry</h3>
+            <p>Real estate, infrastructure and commercial developers, and manufacturers.</p>
+          </div>
+        </article>
+      </div>
+      <div class="more reveal"><a class="text-link" href="industries/">View all sectors</a></div>
+    </div>
+  </section>
+
+    <section class="cta-wrap">
+      <div class="wrap">
+        <div class="cta on-dark reveal">
+          <div>
+            <h3>Need materials for a <em>project?</em></h3>
+            <p>Send us your requirements and we will come back with sourcing options and pricing.</p>
+          </div>
+          <a class="btn btn-solid" href="contact/">Request a Quote</a>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-head">
-        <div class="label">Who We Serve</div>
-        <h2 class="section-title">Built for large-scale and institutional buyers.</h2>
-      </div>
-      <div class="card-grid">
-        <div class="card">
-          <img class="tvx-card-img" src="assets/img/commercial-institutional.webp" alt="Commercial and institutional buildings" loading="lazy">
-          <h3>Government &amp; County Institutions</h3>
-          <p>Ministries, agencies, county governments, water and utility companies.</p>
-        </div>
-        <div class="card">
-          <img class="tvx-card-img" src="assets/img/construction.webp" alt="Building under construction with a tower crane" loading="lazy">
-          <h3>Contractors &amp; Engineers</h3>
-          <p>Road, civil engineering, and building and construction contractors.</p>
-        </div>
-        <div class="card">
-          <img class="tvx-card-img" src="assets/img/manufacturing.webp" alt="Industrial manufacturing plant" loading="lazy">
-          <h3>Developers &amp; Industry</h3>
-          <p>Real estate, infrastructure and commercial developers, and manufacturers.</p>
-        </div>
-      </div>
-      <div style="margin-top:28px">
-        <a class="back-link" href="industries/" style="margin-bottom:0">View all sectors →</a>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div>
-        <h3>Need materials for a project?</h3>
-        <p>Send us your requirements and we will come back with sourcing options and pricing.</p>
-      </div>
-      <a class="btn btn-solid" href="contact/">Request a Quote</a>
-    </section>
-
-    <section class="contact" id="contact" aria-label="Contact">
-      <div class="label">Contact</div>
-      <div class="grid2">
+  <section class="contact-home" id="contact" aria-label="Contact">
+    <div class="wrap">
+      <div class="sec-head compact reveal"><div class="eyebrow">Contact</div></div>
+      <div class="mailgrid reveal">
         <a class="mail" href="mailto:operations@tunivix.com"><small>Operations</small><span>operations@tunivix.com</span></a>
         <a class="mail" href="mailto:engineering@tunivix.com"><small>Engineering</small><span>engineering@tunivix.com</span></a>
         <a class="mail" href="mailto:accounting@tunivix.com"><small>Accounting</small><span>accounting@tunivix.com</span></a>
         <a class="mail" href="mailto:noel.shimba@tunivix.com"><small>Noel Shimba</small><span>noel.shimba@tunivix.com</span></a>
       </div>
-      <div style="margin-top:28px">
-        <a class="back-link" href="contact/" style="margin-bottom:0">Full contact details →</a>
-      </div>
-    </section>
+      <div class="more reveal"><a class="text-link" href="contact/">Full contact details</a></div>
+    </div>
+  </section>
 
-  </div>
 </main>
 
-<footer>
+<footer class="on-dark">
   <div class="wrap">
     <div class="foot">
       <div>
