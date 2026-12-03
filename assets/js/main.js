@@ -5,21 +5,79 @@ document.querySelectorAll('[data-year]').forEach(function(el){
   el.textContent = new Date().getFullYear();
 });
 
-// Mobile nav toggle
+// Header: turns solid after scrolling; mobile menu toggle
 (function(){
+  var header = document.getElementById('siteHeader');
   var toggle = document.querySelector('.nav-toggle');
   var links = document.querySelector('.nav-links');
+
+  function onScroll(){
+    if(header) header.classList.toggle('is-solid', window.scrollY > 24);
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+
   if(!toggle || !links) return;
-  toggle.addEventListener('click', function(){
-    var open = links.classList.toggle('open');
+
+  function setOpen(open){
+    links.classList.toggle('open', open);
+    if(header) header.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  toggle.addEventListener('click', function(){
+    setOpen(!links.classList.contains('open'));
   });
   links.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click', function(){
-      links.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
-    });
+    a.addEventListener('click', function(){ setOpen(false); });
   });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') setOpen(false);
+  });
+  window.addEventListener('resize', function(){
+    if(window.innerWidth > 900) setOpen(false);
+  });
+})();
+
+// Scroll reveal (content stays visible if JS or IntersectionObserver is unavailable)
+(function(){
+  var items = document.querySelectorAll('.reveal');
+  if(!items.length) return;
+  if(!('IntersectionObserver' in window)){
+    items.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, {threshold:0.12, rootMargin:'0px 0px -6% 0px'});
+  items.forEach(function(el){ io.observe(el); });
+})();
+
+// Gentle parallax on wide photo bands (skipped for reduced motion)
+(function(){
+  var bands = document.querySelectorAll('.band-img img');
+  if(!bands.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var ticking = false;
+  function update(){
+    bands.forEach(function(img){
+      var box = img.parentElement.getBoundingClientRect();
+      var vh = window.innerHeight;
+      if(box.bottom < 0 || box.top > vh) return;
+      var p = (box.top + box.height / 2 - vh / 2) / vh;
+      img.style.transform = 'translate3d(0,' + (p * -60).toFixed(1) + 'px,0)';
+    });
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ window.requestAnimationFrame(update); ticking = true; }
+  }, {passive:true});
+  update();
 })();
 
 // Contact form: builds a mailto: draft (works on static hosting with no backend).
