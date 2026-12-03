@@ -19,17 +19,19 @@
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Montserrat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
-
-<header class="site-header">
+<a class="sr-only" href="#main">Skip to content</a>
+<header class="site-header" id="siteHeader">
   <div class="wrap nav">
     <a class="nav-mark" href="../" aria-label="Tunivix Industries Limited home">
-      <img src="../assets/img/tunivix-logo-light.png" alt="Tunivix" width="135" height="32">
+      <img class="l-dark" src="../assets/img/tunivix-logo.png" alt="Tunivix" width="135" height="32">
+      <img class="l-light" src="../assets/img/tunivix-logo-light.png" alt="" width="135" height="32" aria-hidden="true">
     </a>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
       <a href="../">Home</a>
       <a href="../about/">About</a>
       <a href="../services/">Services</a>
@@ -37,27 +39,28 @@
       <a href="../contact/" aria-current="page">Contact</a>
       <a class="nav-cta" href="../contact/">Request a Quote</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="bars"><i></i><i></i></span>
     </button>
   </div>
 </header>
 
-<header class="page-hero">
-  <div class="wrap">
-    <div class="page-kicker">Contact</div>
-    <h1 class="page-title">Tell us what you need.</h1>
-    <p class="page-lede">Reach the team directly, or send your requirements below and we will route them internally.</p>
-  </div>
-</header>
+<main id="main">
 
-<main>
-  <div class="wrap">
-    <section class="section">
+  <section class="page-hero" data-word="Contact">
+    <div class="wrap">
+      <div class="eyebrow">Contact</div>
+      <h1 class="page-title">Tell us <em>what you need.</em></h1>
+      <p class="page-lede">Reach the team directly, or send your requirements below and we will route them internally.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
       <div class="contact-layout">
 
-        <div>
-          <div class="label">Direct Lines</div>
+        <div class="reveal">
+          <div class="eyebrow">Direct Lines</div>
           <div class="direct-line">
             <small>Operations</small>
             <a href="mailto:operations@tunivix.com">operations@tunivix.com</a>
@@ -80,8 +83,8 @@
           </div>
         </div>
 
-        <div>
-          <div class="label">Send an Enquiry</div>
+        <div class="form-card reveal" style="--d:.12s">
+          <div class="eyebrow">Send an Enquiry</div>
           <!--
             EDIT: This form opens the visitor's email client with a pre-filled draft,
             so it works on static hosting with no backend. For in-page submission,
@@ -91,11 +94,11 @@
           <form id="inquiryForm">
             <div class="form-field">
               <label for="f-name">Name</label>
-              <input type="text" id="f-name" name="name" required>
+              <input type="text" id="f-name" name="name" autocomplete="name" required>
             </div>
             <div class="form-field">
               <label for="f-email">Email</label>
-              <input type="email" id="f-email" name="email" required>
+              <input type="email" id="f-email" name="email" autocomplete="email" required>
             </div>
             <div class="form-field">
               <label for="f-service">Enquiry type</label>
@@ -114,17 +117,17 @@
               <label for="f-message">Your requirements</label>
               <textarea id="f-message" name="message" required></textarea>
             </div>
-            <button type="submit" class="btn btn-solid" style="border:none;cursor:pointer">Send Enquiry</button>
+            <button type="submit" class="btn btn-solid">Send Enquiry</button>
             <p class="form-note">This opens your email app with the message pre-filled, addressed to our operations team.</p>
           </form>
         </div>
 
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
 
-<footer>
+<footer class="on-dark">
   <div class="wrap">
     <div class="foot">
       <div>
